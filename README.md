@@ -78,7 +78,7 @@ Antes de nada, abre el emulador (en Android Studio o en ventana independiente).
 
 Aparece un icono de mano en la barra de menús y, la primera vez, un recuadro verde de calibración con el nombre y la resolución del AVD que ha encontrado.
 
-<p align="center"><img src="docs/paso-1-abrir.png" alt="Recuadro verde de calibración de EmuTouch junto a la ventana del emulador" width="600"></p>
+<p align="center"><img src="docs/uso-1-abrir.png" alt="Recuadro verde de calibración de EmuTouch junto a la ventana del emulador" width="600"></p>
 
 ### 2. Pon el recuadro encima de la pantalla del emulador
 
@@ -86,13 +86,13 @@ Arrástralo y redimensiónalo hasta que tape **exactamente** la pantalla del emu
 
 Con el emulador en ventana independiente puedes ahorrártelo: menú de la mano → **Encajar en la ventana del emulador independiente** (una vez) o **Seguir la ventana del emulador independiente** (se recoloca solo si mueves la ventana).
 
-<p align="center"><img src="docs/paso-2-encima.png" alt="Recuadro verde de EmuTouch tapando por completo la pantalla del emulador" width="352"></p>
+<p align="center"><img src="docs/uso-2-encima.png" alt="Recuadro verde de EmuTouch tapando por completo la pantalla del emulador" width="352"></p>
 
 ### 3. Activa el multitáctil
 
 Menú de la mano → **Activar multitáctil**, o **⌃⌥⌘T**. El recuadro verde desaparece y queda un borde azul fino (si «Mostrar borde del área táctil» está marcado): desde ese momento los dedos que pongas sobre la pantalla del emulador llegan a Android, todos a la vez. El mismo atajo lo desactiva para volver a usar Android Studio con normalidad.
 
-<p align="center"><img src="docs/paso-3-activar.png" alt="Menú de EmuTouch en la barra de menús con la opción Activar multitáctil" width="469"></p>
+<p align="center"><img src="docs/uso-3-activar.png" alt="Menú de EmuTouch en la barra de menús con la opción Activar multitáctil" width="469"></p>
 
 El área se guarda para cada AVD, así que la próxima vez basta con el paso 3. Si mueves o cambias el tamaño del panel de Android Studio, vuelve a calibrar (menú → **Calibrar área sobre la pantalla del emulador…**). Si giras el dispositivo, cambia **Orientación del dispositivo** en el menú.
 
