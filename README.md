@@ -49,6 +49,7 @@ Lo que ve el kernel de Android durante uno de esos pellizcos ([registro completo
 ## Requisitos
 
 - Mac con pantalla táctil y macOS 27 para el multitáctil directo (la app arranca desde macOS 14, y el ratón y el trackpad funcionan en cualquier Mac).
+- **Probado en un MacBook Pro con pantalla táctil PROLED XDR** (Apple M5 Pro, macOS 27.3).
 - Android Emulator con gRPC activo (lo está por defecto en las versiones recientes). Probado con el emulador 37.2.13.0 y un AVD *Medium Phone API 37.0*.
 - Para compilar: Swift 6 (Xcode 16 o las Command Line Tools).
 
@@ -137,4 +138,4 @@ EmuTouch es un rodeo. Para que funcione de serie haría falta:
 
 ### English
 
-EmuTouch brings real multi-touch to the Android Emulator on touchscreen Macs. On macOS 27, direct touches only reach apps through gesture recognizers; the emulator (Qt) and Android Studio's Running Devices panel (Swing) don't use them, so they only ever see a single mouse pointer. EmuTouch is a menu bar app that puts a transparent overlay on top of the emulator screen, collects up to 9 direct touches with an `NSGestureRecognizer`, and forwards them through the emulator's official gRPC API (`streamInputEvent`). No dependencies. Build with `./scripts/build_app.sh`, calibrate the green box over the emulator screen, and toggle with ⌃⌥⌘T. While the overlay is on, taps on Android's on-screen keyboard work as touches, and the Mac keyboard goes back to the emulator window when a touch ends (or is forwarded over gRPC when the emulator is embedded in Android Studio).
+EmuTouch brings real multi-touch to the Android Emulator on touchscreen Macs. On macOS 27, direct touches only reach apps through gesture recognizers; the emulator (Qt) and Android Studio's Running Devices panel (Swing) don't use them, so they only ever see a single mouse pointer. EmuTouch is a menu bar app that puts a transparent overlay on top of the emulator screen, collects up to 9 direct touches with an `NSGestureRecognizer`, and forwards them through the emulator's official gRPC API (`streamInputEvent`). No dependencies. Build with `./scripts/build_app.sh`, calibrate the green box over the emulator screen, and toggle with ⌃⌥⌘T. Tested on a MacBook Pro with the PROLED XDR touchscreen (Apple M5 Pro, macOS 27.3). While the overlay is on, taps on Android's on-screen keyboard work as touches, and the Mac keyboard goes back to the emulator window when a touch ends (or is forwarded over gRPC when the emulator is embedded in Android Studio).
