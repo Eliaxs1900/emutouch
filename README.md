@@ -31,6 +31,10 @@ Dos fotogramas de la grabación, acercando (izquierda) y alejando (derecha). Las
 
 ![Dos dedos a la vez en el emulador: P: 2/2](docs/dos-dedos.png)
 
+Y con más dedos: una app de prueba multitáctil en el emulador, tocada con cinco dedos a la vez en la pantalla del Mac (*Fingers: 5*):
+
+<p align="center"><img src="docs/cinco-dedos.gif" alt="Cinco dedos a la vez en una app de prueba multitáctil dentro del emulador" width="320"></p>
+
 Lo que ve el kernel de Android durante uno de esos pellizcos ([registro completo](docs/getevent-dos-dedos.log)): cada dedo entra en su propio slot con su propio `TRACKING_ID`, se mueven a la vez y se levantan con `ffffffff`.
 
 ```
