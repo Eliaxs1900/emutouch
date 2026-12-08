@@ -70,15 +70,33 @@ xattr -dr com.apple.quarantine EmuTouch.app
 open dist/EmuTouch.app
 ```
 
-## Uso
+## Uso, paso a paso
 
-1. Abre el emulador (en Android Studio o en ventana independiente) y luego EmuTouch. Aparece un icono de mano en la barra de menús.
-2. **Calibra**: arrastra y redimensiona el recuadro verde hasta cubrir la pantalla del emulador. La proporción del recuadro queda fija a la del AVD.
-   - Si el emulador está en ventana independiente, usa **Encajar en la ventana del emulador independiente** o **Seguir la ventana del emulador independiente**.
-3. **Activa el multitáctil** con **⌃⌥⌘T**. El mismo atajo lo desactiva para volver a usar Android Studio con normalidad.
-4. Si giras el dispositivo, cambia **Orientación del dispositivo** en el menú.
+Antes de nada, abre el emulador (en Android Studio o en ventana independiente).
 
-El área se guarda para cada AVD. Si mueves o cambias el tamaño del panel de Android Studio, vuelve a calibrar.
+### 1. Abre EmuTouch
+
+Aparece un icono de mano en la barra de menús y, la primera vez, un recuadro verde de calibración con el nombre y la resolución del AVD que ha encontrado.
+
+<p align="center"><img src="docs/paso-1-abrir.png" alt="Recuadro verde de calibración de EmuTouch junto a la ventana del emulador" width="600"></p>
+
+### 2. Pon el recuadro encima de la pantalla del emulador
+
+Arrástralo y redimensiónalo hasta que tape **exactamente** la pantalla del emulador: el 100 % del área de Android, sin la barra de título ni la barra lateral de botones. La proporción del recuadro queda fija a la del AVD, así que solo hay que ajustar posición y tamaño.
+
+Con el emulador en ventana independiente puedes ahorrártelo: menú de la mano → **Encajar en la ventana del emulador independiente** (una vez) o **Seguir la ventana del emulador independiente** (se recoloca solo si mueves la ventana).
+
+<p align="center"><img src="docs/paso-2-encima.png" alt="Recuadro verde de EmuTouch tapando por completo la pantalla del emulador" width="352"></p>
+
+### 3. Activa el multitáctil
+
+Menú de la mano → **Activar multitáctil**, o **⌃⌥⌘T**. El recuadro verde desaparece y queda un borde azul fino (si «Mostrar borde del área táctil» está marcado): desde ese momento los dedos que pongas sobre la pantalla del emulador llegan a Android, todos a la vez. El mismo atajo lo desactiva para volver a usar Android Studio con normalidad.
+
+<p align="center"><img src="docs/paso-3-activar.png" alt="Menú de EmuTouch en la barra de menús con la opción Activar multitáctil" width="419"></p>
+
+El área se guarda para cada AVD, así que la próxima vez basta con el paso 3. Si mueves o cambias el tamaño del panel de Android Studio, vuelve a calibrar (menú → **Calibrar área sobre la pantalla del emulador…**). Si giras el dispositivo, cambia **Orientación del dispositivo** en el menú.
+
+<sub>En las capturas, el contenido de Android está pixelado: no hace falta para seguir los pasos.</sub>
 
 ### Teclado
 
